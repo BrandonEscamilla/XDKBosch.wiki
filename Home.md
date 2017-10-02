@@ -1,5 +1,5 @@
 Welcome to the XDKBosch wiki!
 
 This project was created by:
-Brandon Escamilla 
+Brandon Escamilla /n
 Edson Luis perez
